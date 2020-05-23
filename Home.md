@@ -97,17 +97,6 @@ I also recommend using **Python 3.4+** although I haven't even tried it yet on t
 * **docs** - I've really took my time to write all of this so I would appreciate you checking it out
 * **graphs** - yEd graphs are stored in this directory by default
 
-### Additional Links
-
-Here are some other .md links for You to read about this project.
-* [A list of available functions](docs/FSM.md)
-* [Tutorial](docs/tutorial.md) - make a _"Hello, World!"_ type of application (sort of). Also some more insight on what happens in the code itself.
-* [Example 1](docs/examples/example1.md) - a simple e-mail validation machine
-* [Example 2](docs/examples/example2.md) - an example for developing with multiple machines
-* [Example 3](docs/examples/example3.md) - an example showcasing Base64 encode with this paradigm
-* [Example 4](docs/examples/example4.md) - developing your embedded application with _complex_ behaviour
-* [Other](docs/other.md)
-
 
 [1]: https://en.wikipedia.org/wiki/Automata-based_programming "Automata-based programming"
 [2]: https://cs.lmu.edu/~ray/notes/paradigms/ "Programming Paradigms"
